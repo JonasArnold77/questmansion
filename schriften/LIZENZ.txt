@@ -1,0 +1,3 @@
+Fredoka: Copyright The Fredoka Project Authors (https://github.com/hafontia/Fredoka-One)
+Atkinson Hyperlegible: Copyright Braille Institute of America, Inc.
+Beide unter der SIL Open Font License 1.1: https://openfontlicense.org
